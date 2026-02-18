@@ -1,0 +1,125 @@
+    1  ssh evgenmacubuntu@192.168.50.189 
+    2  virtualbox
+    3  exit
+    4  whoani
+    5  whoami
+    6  uname
+    7  uname
+    8  hostname
+    9  hostname -I
+   10  hostname - I
+   11  hostname - f
+   12  hostname - d
+   13  -- help
+   14  help
+   15  nano
+   16  ls
+   17  cd VirtualBox\ VMs
+   18  ls
+   19  cd Nobara36
+   20  cd ../..
+   21  open -a Parallels\ Desktop
+   22  prlctl start "Windows 11"
+   23  prlctl start "Windows 11"
+   24  prlctl start "Windows 11"
+   25  prlctl start "Windows 11"
+   26  open -a Parallels\ Desktop
+   27  prlctl start "Windows 11"
+   28  prlctl start "Windows 11"
+   29  prlctl start "Windows 11"
+   30  prlctl start "Windows 11"
+   31  clear
+   32  pwd
+   33  pwd
+   34  cd
+   35  cd 
+   36  ls
+   37  $ git version
+   38  quit
+   39  exit
+   40  ll
+   41  ss
+   42  ls
+   43   git version 
+   44  clear 
+   45  git vwrsion
+   46  git version 
+   47  chmod +x ./install.sh && sudo ./install.sh
+   48  chmod +x ./install.sh && sudo ./install.sh 
+   49  crrutil disable
+   50  crutil disable
+   51  createinstallmedia
+   52  sudo /Applications/Install\ macOS\ High\ Sierra.app/Contents/Resources/createinstallmedia --volume /Volumes/BootFlash
+   53  diskutil list
+   54  username
+   55  ll
+   56  usrname
+   57  info
+   58  help
+   59  whoami
+   60  whoami
+   61  sudo rm -rf/Users/evgenjobs/.Trash/Install\macOS\High Sierra.app
+   62  sudo rm -rf/Users/evgenjobs/.Trash/Install\macOS\HighSierra.app
+   63  ls
+   64  cd downloads
+   65  ls
+   66  clear
+   67  ../
+   68  /..
+   69  cd
+   70  ls
+   71  mac-adrees
+   72  ifconfig en0
+   73  <strong>ipconfig</strong> getifaddr en0
+   74  /Volumes/Wondershare\ Recoverit\ 13.0.1.2/Open\ Gatekeeper\ Friendly ; exit;
+   75  chmod +x ./install.sh && sudo ./install.sh 
+   76  exit
+   77  chmod +x ./install.sh && sudo ./install.sh
+   78  who am i
+   79  npm install @react-navigation/native @react-navigation/stack react-native-linear-gradient react-native-gesture-handler react-native-reanimated react-native-screens react-native-safe-area-context
+   80  ifconfig
+   81  ifconfig
+   82  ifconfig
+   83  hostname
+   84  sudo /Applications/AmneziaVPN.app/Contents/MacOS/AmneziaVPN-service
+   85  ftp://192.168.1.44:6578
+   86  ftp://192.168.1.44:6578
+   87  git --version
+   88  git clone https://github.com/EvgeniiKpi/HW_10
+   89  git clone https://github.com/EvgeniiKpi/HW_10
+   90  cd HW_10\n
+   91  ls\n
+   92  ls\n
+   93  ls -a
+   94  touch text_ignore.txt\n
+   95  ls -a
+   96  nano .gitignore\n
+   97  git status 
+   98  git add .\n
+   99  git add .\n
+  100  git commit -m "Added text_ignore.txt to gitignore"\n
+  101  git status\n
+  102  touch main_test.txt\n
+  103  git status\n
+  104  git add .\n
+  105  git commit -m "Added main_test.txt"\n
+  106  git status\n
+  107  git checkout -b develop\n
+  108  git branch\n
+  109  touch develop_test.txt\n
+  110  git status\n
+  111  git add .\n
+  112  git commit -m "Added develop_test.txt"\n
+  113  nano develop_test.txt\n
+  114  git status\n
+  115  git add .\n
+  116  git commit -m "Updated develop_test.txt with small change"\n
+  117  git checkout main\n
+  118  git branch\n
+  119  git merge develop\n
+  120  git log\n
+  121  q
+  122  git merge
+  123  git log\n
+  124  q
+  125  q
